@@ -394,8 +394,7 @@ html,body{overflow-x:hidden}@media(max-width:600px){.university-lockups{width:mi
 .refine-chart svg:hover .rf-bar:hover rect{opacity:1}
 .figure-note{grid-column:1/-1;width:100%;max-width:980px;margin:8px auto 0;font:italic 400 13px/1.7 "DM Sans",sans-serif;color:#6a778a;text-align:left}
 
-/* Round 18: venue badge above the hero kicker */
-.hero-venue{display:flex;width:max-content;max-width:100%;align-items:center;gap:9px;margin:0 auto 16px;padding:7px 16px 7px 13px;border:1px solid #8fdcff59;border-radius:999px;background:#2fa1f71c;font:500 12px/1 "DM Sans","Segoe UI",sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:#cfe3ff;backdrop-filter:blur(6px)}
+/* Round 18: venue line above the hero kicker */
+.hero-venue{margin:0 0 14px;font:500 13px/1 "DM Sans","Segoe UI",sans-serif;letter-spacing:2.2px;text-transform:uppercase;color:#bcd8ff}
 .hero-venue b{font-weight:700;color:#fff}
-.hero-venue-dot{width:7px;height:7px;border-radius:50%;background:#7fe2ff;box-shadow:0 0 10px #7fe2ffb0}
-@media(max-width:600px){.hero-venue{margin-bottom:12px;padding:6px 13px 6px 11px;font-size:10px;letter-spacing:1.2px}}
+@media(max-width:600px){.hero-venue{margin-bottom:11px;font-size:11px;letter-spacing:1.6px}}
